@@ -5,7 +5,7 @@ Explore and compare credit cards (cartão de crédito, tarjeta de crédito) in P
 ## Try asking
 
 - Which cards in Portugal have no yearly fee?
-- Tell me about [card name].
+- Which cards in Spain pay cashback?
 - Que cartões de crédito têm cashback?
 - ¿Qué tarjetas de crédito no tienen comisión anual?
 
