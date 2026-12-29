@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dendryq": {
+      "type": "http",
+      "url": "https://dendryq.com/mcp"
+    }
+  }
+}
