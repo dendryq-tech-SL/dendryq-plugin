@@ -1,10 +1,13 @@
 {
   "name": "dendryq",
   "displayName": "dendryq",
-  "version": "1.1.10",
-  "description": "Explore and compare credit cards in Portugal and Spain.",
+  "version": "1.1.11",
+  "description": "Explore and compare credit cards (cartão de crédito, tarjeta de crédito) in Portugal and Spain, regularly updated from each bank's published terms.",
   "author": {
-    "name": "dendryq tech, S.L."
+    "name": "dendryq tech, S.L.",
+    "url": "https://dendryq.com"
   },
+  "homepage": "https://dendryq.com",
+  "license": "LicenseRef-Dendryq-Credit-Cards",
   "privacyPolicyUrl": "https://dendryq.com/privacy"
 }
