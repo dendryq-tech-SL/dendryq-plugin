@@ -1,7 +1,0 @@
-Copyright (c) 2026 dendryq tech, S.L.
-
-Permission is granted to use this plugin so that an assistant can
-read credit-card terms through the dendryq connector.
-
-The plugin does not include the card dataset. Prices are served by that
-connector. No other rights are granted.
