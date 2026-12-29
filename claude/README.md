@@ -25,17 +25,17 @@ Explore and compare credit cards (cartão de crédito, tarjeta de crédito) in P
 
 You see up to five cards, or the full list if you ask.
 
-## Set up
+## Connection
 
-Open the **Connectors** tab and connect `https://dendryq.com/mcp`. No account needed.
+This plugin uses the dendryq connector at `https://dendryq.com/mcp`. No account needed.
 
 ## Good to know
 
 This is information, not financial advice or an application. dendryq does not pick a "best" card, approve credit or estimate your limit. A request reads dendryq's stored copy of the banks' terms. It does not contact the bank.
 
-## What this plugin runs and connects to
+## What this plugin connects to
 
-It contains one skill and two list commands. They call one tool, `search_credit_cards`, at `https://dendryq.com/mcp`, which reads dendryq's stored copy of the banks' terms. There are no hooks, local programs, background processes or code downloads. Card links pass through dendryq before opening the bank's page.
+It contains one skill and two ready-made lists, one for Portugal and one for Spain. They call one tool, `search_credit_cards`, at `https://dendryq.com/mcp`, which reads dendryq's stored copy of the banks' terms. It does nothing else on your device. Card links pass through dendryq before opening the bank's page.
 
 ## Data and privacy
 

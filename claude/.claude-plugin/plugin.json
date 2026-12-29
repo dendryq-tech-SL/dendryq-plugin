@@ -2,7 +2,7 @@
   "name": "dendryq",
   "displayName": "dendryq",
   "icon": "./.claude-plugin/icon.png",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "description": "Explore and compare credit cards (cartão de crédito, tarjeta de crédito) in Portugal and Spain, regularly updated from each bank's published terms.",
   "author": {
     "name": "dendryq tech, S.L.",
