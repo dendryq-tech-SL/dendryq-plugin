@@ -11,7 +11,7 @@ Explore and compare credit cards (cartão de crédito, tarjeta de crédito) in P
 
 ## What you get
 
-- **Card:** the bank and the card name, with a link to the bank's page.
+- **Card:** the bank and the card name. When the connector answers, the name opens the bank's page.
 - **Who can get it:** everyone, or the group the bank sells the card to.
 - **Ways to pay:** pay in full each month, revolving, or split a purchase.
 - **Yearly fee:** the first year and from the second year, before Portugal's 4% stamp duty.
@@ -35,7 +35,7 @@ This is information, not financial advice or an application. dendryq does not pi
 
 ## What this plugin connects to
 
-It contains one skill, two ready-made lists, one for Portugal and one for Spain, and a copy of the published card terms. The skill can call one tool, `search_credit_cards`, at `https://dendryq.com/mcp`. When the connector answers, card links pass through dendryq before opening the bank's page. When the file answers, the link opens the bank's page.
+It contains one skill, two ready-made lists, one for Portugal and one for Spain, and a copy of the published card terms. The skill can call one tool, `search_credit_cards`, at `https://dendryq.com/mcp`. When the connector answers, card links pass through dendryq before opening the bank's page. When the file answers, the card name has no bank page.
 
 ## Data and privacy
 

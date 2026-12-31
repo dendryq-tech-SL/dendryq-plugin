@@ -6,7 +6,6 @@
       "bank": "MyInvestor",
       "card": "Tarjeta de crédito",
       "country": "ES",
-      "link": "https://myinvestor.es/cuentas-tarjetas/tarjetas/?tab=credito",
       "who_can_get_it": "Account holder (>3 months old) + €1.200 average balance",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -49,7 +48,6 @@
       "bank": "Abanca",
       "card": "Visa Proyecta",
       "country": "ES",
-      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-visa-proyecta/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -83,7 +81,6 @@
       "bank": "Abanca",
       "card": "Visa Clip",
       "country": "ES",
-      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-visa-clip/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -143,7 +140,6 @@
       "bank": "Deutsche Bank",
       "card": "Familia DB",
       "country": "ES",
-      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/familia.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -187,7 +183,6 @@
       "bank": "Deutsche Bank",
       "card": "Shopping",
       "country": "ES",
-      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/shopping.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -242,7 +237,6 @@
       "bank": "Ibercaja",
       "card": "Joven Visa +ONE",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-joven-visa-mas-one/",
       "who_can_get_it": "Age 18–30",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -270,7 +264,6 @@
       "bank": "AXI",
       "card": "Tarjeta AXI",
       "country": "ES",
-      "link": "https://axi-card.es/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -297,7 +290,6 @@
       "bank": "Bankinter Consumer Finance",
       "card": "Club Mapfre",
       "country": "ES",
-      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-clubmapfre",
       "who_can_get_it": "Mapfre insurance customers (Club Mapfre members)",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -360,7 +352,6 @@
       "bank": "Bankinter Consumer Finance",
       "card": "Mastercard Moeve gow",
       "country": "ES",
-      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-moeve",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -428,7 +419,6 @@
       "bank": "BBVA",
       "card": "A Tu Ritmo Revolving",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/a-tu-ritmo.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -457,7 +447,6 @@
       "bank": "BBVA",
       "card": "Aqua Más",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-credito-aqua.html",
       "who_can_get_it": "New clients only",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -488,7 +477,6 @@
       "bank": "BBVA",
       "card": "Aqua Más para jóvenes",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-credito-joven-aqua.html",
       "who_can_get_it": "Age 18–29",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -519,7 +507,6 @@
       "bank": "BBVA",
       "card": "Aqua Máxima",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-maxima.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -567,7 +554,6 @@
       "bank": "BBVA",
       "card": "Aqua Oro Alto Valor Banca Personal",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/aqua-oro-alto-valor-banca-personal.html",
       "who_can_get_it": "Premium clients",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -596,7 +582,6 @@
       "bank": "BBVA",
       "card": "Infinite UHN",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-infinite-patrimonios.html",
       "who_can_get_it": "Ultra-high-net-worth clients (UHN Patrimonios)",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -649,7 +634,6 @@
       "bank": "BBVA",
       "card": "Platinum Alto Valor Banca Privada",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/platinum-alto-valor-banca-privada.html",
       "who_can_get_it": "Private banking clients",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -682,7 +666,6 @@
       "bank": "Banco Sabadell",
       "card": "Tarjeta de crédito Classic",
       "country": "ES",
-      "link": "https://www.bancsabadell.com/bsnacional/es/particulares/tarjetas-bancarias/tarjeta-credito-classic/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -713,7 +696,6 @@
       "bank": "Banco Santander",
       "card": "Tarjeta de Crédito Santander",
       "country": "ES",
-      "link": "https://www.bancosantander.es/particulares/tarjetas/credito/tarjeta-credito/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -741,7 +723,6 @@
       "bank": "Cajamar",
       "card": "Cajamar Consumo",
       "country": "ES",
-      "link": "https://www.cajamar.es/es/particulares/productos-y-servicios/tarjetas/tarjeta-cajamar-consumo/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -770,7 +751,6 @@
       "bank": "Cetelem",
       "card": "Tarjeta de Crédito Cetelem",
       "country": "ES",
-      "link": "https://www.cetelem.es/tarjetas",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -799,7 +779,6 @@
       "bank": "Cofidis",
       "card": "Tarjeta de Crédito Cofidis",
       "country": "ES",
-      "link": "https://www.cofidis.es/es/credito-online/tarjeta-de-credito.html",
       "who_can_get_it": "Cofidis credit line holder + over 6 months as a client and instalments paid on time",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -828,7 +807,6 @@
       "bank": "Deutsche Bank",
       "card": "Crédito Más",
       "country": "ES",
-      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/credito-mas.html",
       "who_can_get_it": "New clients only; Cuenta Más DB holder + salary paid in",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -864,7 +842,6 @@
       "bank": "Financiera El Corte Inglés",
       "card": "Tarjeta El Corte Inglés",
       "country": "ES",
-      "link": "https://www.financieraelcorteingles.es/ns/tarjeta",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -914,7 +891,6 @@
       "bank": "ING España",
       "card": "One ING credit card",
       "country": "ES",
-      "link": "https://www.ing.es/tarjetas-ing/pago-flexible",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -947,7 +923,6 @@
       "bank": "Kutxabank",
       "card": "Visa Dual Korner",
       "country": "ES",
-      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-dual-korner/pys",
       "who_can_get_it": "Age 18–30",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -989,7 +964,6 @@
       "bank": "Openbank",
       "card": "Open Credit",
       "country": "ES",
-      "link": "https://www.openbank.es/tarjeta-credito-visa-open-credit",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1033,7 +1007,6 @@
       "bank": "Openbank",
       "card": "Virtual Credit",
       "country": "ES",
-      "link": "https://www.openbank.es/tarjeta-credito-virtual",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1074,7 +1047,6 @@
       "bank": "Revolut",
       "card": "Tarjeta Crédito",
       "country": "ES",
-      "link": "https://www.revolut.com/es-ES/credit-cards/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1113,7 +1085,6 @@
       "bank": "WiZink",
       "card": "MaX Dia",
       "country": "ES",
-      "link": "https://www.wizink.es/public/tarjetas-de-credito/tarjeta-max-dia",
       "who_can_get_it": "Age 25 or over",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1164,7 +1135,6 @@
       "bank": "WiZink",
       "card": "WiZink Click",
       "country": "ES",
-      "link": "https://www.wizink.es/public/tarjetas-de-credito/wizink-click",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1197,7 +1167,6 @@
       "bank": "WiZink",
       "card": "WiZink Now",
       "country": "ES",
-      "link": "https://www.wizink.es/public/tarjetas-de-credito/wizink-now",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1232,7 +1201,6 @@
       "bank": "imagin",
       "card": "Tarjeta MyCard",
       "country": "ES",
-      "link": "https://www.imagin.com/tarjetas/credito/tarjeta-mycard",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1257,7 +1225,6 @@
       "bank": "imagin",
       "card": "Tarjeta imagin crédito",
       "country": "ES",
-      "link": "https://www.imagin.com/tarjetas/credito/tarjeta-imagin-credito",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1286,7 +1253,6 @@
       "bank": "imagin",
       "card": "Tarjeta imagin&Go",
       "country": "ES",
-      "link": "https://www.imagin.com/tarjetas/credito/tarjeta-imaginandgo",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -1313,7 +1279,6 @@
       "bank": "BBVA",
       "card": "VIA-T",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-telepeaje-via-t.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -1347,7 +1312,6 @@
       "bank": "Openbank",
       "card": "VIA-T",
       "country": "ES",
-      "link": "https://www.openbank.es/tarjeta-via-t-credito",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1385,7 +1349,6 @@
       "bank": "Unicaja Banco",
       "card": "Mastercard Crédito Joven Contactless",
       "country": "ES",
-      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-mastercard-credito-joven-contactless",
       "who_can_get_it": "Under 30",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1435,7 +1398,6 @@
       "bank": "Bankinter Consumer Finance",
       "card": "Línea Directa Aseguradora",
       "country": "ES",
-      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-lda",
       "who_can_get_it": "Línea Directa insurance customers",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1489,7 +1451,6 @@
       "bank": "Ibercaja",
       "card": "Visa Dorada Ibercaja",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-dorada-ibercaja/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -1516,7 +1477,6 @@
       "bank": "Ibercaja",
       "card": "Visa Universal +7",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/universal-mas-7/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1545,7 +1505,6 @@
       "bank": "BBVA",
       "card": "Viajes+",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-viajes.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1592,7 +1551,6 @@
       "bank": "Ibercaja",
       "card": "Visa Dorada Renfe",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-dorada-renfe/",
       "who_can_get_it": "Over 60",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -1630,7 +1588,6 @@
       "bank": "CaixaBank",
       "card": "Visa &Go",
       "country": "ES",
-      "link": "https://www.caixabank.es/particular/tarjetas/tarjeta-visa-go.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -1662,7 +1619,6 @@
       "bank": "Deutsche Bank",
       "card": "Tarjeta Crédito DB",
       "country": "ES",
-      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/credito-db.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1692,7 +1648,6 @@
       "bank": "Ibercaja",
       "card": "Visa Dual",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-de-credito-visa-dual/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1725,7 +1680,6 @@
       "bank": "Ibercaja",
       "card": "Visa Universal",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-universal/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1781,7 +1735,6 @@
       "bank": "Abanca",
       "card": "Visa Tú",
       "country": "ES",
-      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-tu/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1841,7 +1794,6 @@
       "bank": "BBVA",
       "card": "Dorada Renfe",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-dorada-renfe.html",
       "who_can_get_it": "Over 60",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1888,7 +1840,6 @@
       "bank": "Unicaja Banco",
       "card": "Mastercard FIT Unicaja",
       "country": "ES",
-      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-mastercard-fit",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -1940,7 +1891,6 @@
       "bank": "Unicaja Banco",
       "card": "Tarjeta Mastercard Crédito Contactless",
       "country": "ES",
-      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-mastercard-credito-contactless",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2000,7 +1950,6 @@
       "bank": "Unicaja Banco",
       "card": "Tarjeta de Crédito Real Madrid",
       "country": "ES",
-      "link": "https://realmadrid.unicajabanco.es/tarjeta-credito",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2036,7 +1985,6 @@
       "bank": "Cajamar",
       "card": "Crédeti",
       "country": "ES",
-      "link": "https://www.cajamar.es/es/particulares/productos-y-servicios/tarjetas/tarjetas-credito/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2078,7 +2026,6 @@
       "bank": "Kutxabank",
       "card": "Visa Classic",
       "country": "ES",
-      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-classic/pys",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2129,7 +2076,6 @@
       "bank": "Kutxabank",
       "card": "Visa Dual",
       "country": "ES",
-      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-dual/pys",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2184,7 +2130,6 @@
       "bank": "Kutxabank",
       "card": "Visa Nakar",
       "country": "ES",
-      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-nakar/pys",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2235,7 +2180,6 @@
       "bank": "Bankinter Consumer Finance",
       "card": "Air Europa VISA SUMA",
       "country": "ES",
-      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-air-europa",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2287,7 +2231,6 @@
       "bank": "CaixaBank",
       "card": "MyCard",
       "country": "ES",
-      "link": "https://www.caixabank.es/particular/tarjetas/mycard.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2350,7 +2293,6 @@
       "bank": "CaixaBank",
       "card": "Visa Classic",
       "country": "ES",
-      "link": "https://www.caixabank.es/particular/tarjetas/tarjeta-visa-classic.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2409,7 +2351,6 @@
       "bank": "Bankinter",
       "card": "Tarjeta de crédito Bankinter",
       "country": "ES",
-      "link": "https://www.bankinter.com/banca/cuentas-tarjetas/tarjetas/tarjeta-credito",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2466,7 +2407,6 @@
       "bank": "BBVA",
       "card": "Iberia Classic",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-iberia-classic.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2523,7 +2463,6 @@
       "bank": "Iberia Cards",
       "card": "Iberia Aire",
       "country": "ES",
-      "link": "https://www.iberiacards.es/tarjetas-personales/iberia-aire/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2614,7 +2553,6 @@
       "bank": "Kutxabank",
       "card": "Visa Oro",
       "country": "ES",
-      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-oro--0/pys",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2666,7 +2604,6 @@
       "bank": "Ibercaja",
       "card": "Visa Premium",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/visa-premium/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -2703,7 +2640,6 @@
       "bank": "BBVA",
       "card": "Platinum Alto Valor Banca Personal",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/platinum-alto-valor-banca-personal.html",
       "who_can_get_it": "Premium clients",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2736,7 +2672,6 @@
       "bank": "Unicaja Banco",
       "card": "Visa Oro",
       "country": "ES",
-      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-visa-oro",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2787,7 +2722,6 @@
       "bank": "Abanca",
       "card": "Visa Oro",
       "country": "ES",
-      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-visa-oro/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2855,7 +2789,6 @@
       "bank": "Ibercaja",
       "card": "Visa Premium Plus",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/visa-premium-plus/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -2883,7 +2816,6 @@
       "bank": "Deutsche Bank",
       "card": "Tarjeta Crédito Oro DB",
       "country": "ES",
-      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/credito-oro.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2916,7 +2848,6 @@
       "bank": "BBVA",
       "card": "Aqua Oro",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/aqua-oro.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2954,7 +2885,6 @@
       "bank": "BBVA",
       "card": "Infinite Alto Valor Banca Personal",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/infinite-alto-valor-banca-personal.html",
       "who_can_get_it": "Premium clients",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -2998,7 +2928,6 @@
       "bank": "BBVA",
       "card": "Infinite Alto Valor Banca Privada",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/infinite-alto-valor-banca-privada.html",
       "who_can_get_it": "Private banking clients",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3051,7 +2980,6 @@
       "bank": "BBVA",
       "card": "Visa Platinum",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-visa-platinum.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3084,7 +3012,6 @@
       "bank": "Banco Sabadell",
       "card": "Tarjeta de crédito Oro",
       "country": "ES",
-      "link": "https://www.bancsabadell.com/bsnacional/es/particulares/tarjetas-bancarias/tarjeta-credito-classic/#oro",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3113,7 +3040,6 @@
       "bank": "CaixaBank",
       "card": "Visa Oro",
       "country": "ES",
-      "link": "https://www.caixabank.es/particular/tarjetas/tarjeta-visa-oro.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3159,7 +3085,6 @@
       "bank": "Ibercaja",
       "card": "Visa Premium Class",
       "country": "ES",
-      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/visa-premium-class/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest"
@@ -3204,7 +3129,6 @@
       "bank": "BBVA",
       "card": "Iberia Icon",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-iberia-icon.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3267,7 +3191,6 @@
       "bank": "Iberia Cards",
       "card": "Iberia Icon",
       "country": "ES",
-      "link": "https://www.iberiacards.es/tarjetas-personales/iberia-icon/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3322,7 +3245,6 @@
       "bank": "BBVA",
       "card": "Visa Infinite",
       "country": "ES",
-      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-infinite.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3365,7 +3287,6 @@
       "bank": "Banco Sabadell",
       "card": "Tarjeta de crédito Platinum",
       "country": "ES",
-      "link": "https://www.bancsabadell.com/bsnacional/es/particulares/tarjetas-bancarias/tarjeta-credito-classic/#platinum",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3394,7 +3315,6 @@
       "bank": "Unicaja Banco",
       "card": "Visa Platinum",
       "country": "ES",
-      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-visa-platinum",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3426,7 +3346,6 @@
       "bank": "Iberia Cards",
       "card": "Iberia Icon Plus",
       "country": "ES",
-      "link": "https://www.iberiacards.es/tarjetas-personales/icon-plus/",
       "who_can_get_it": "Holders of Iberia Icon",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3490,7 +3409,6 @@
       "bank": "Deutsche Bank",
       "card": "Tarjeta Crédito World Elite DB",
       "country": "ES",
-      "link": "https://www.deutsche-bank.es/es/banca-privada/cuentas-tarjetas/world-elite.html",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -3542,7 +3460,6 @@
       "bank": "Iberia Cards",
       "card": "Iberia Zenit",
       "country": "ES",
-      "link": "https://www.iberiacards.es/tarjetas-personales/iberia-zenit/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Pay in full each month, no interest",
@@ -3596,7 +3513,6 @@
       "bank": "Plazo",
       "card": "Tarjeta de crédito Plazo",
       "country": "ES",
-      "link": "https://plazo.es/tarjeta-de-credito/",
       "who_can_get_it": "Everyone",
       "ways_to_pay": [
         "Revolving: pay part each month, interest on the rest"
@@ -3640,7 +3556,6 @@
       "bank": "WiZink",
       "card": "Aplazame de WiZink",
       "country": "ES",
-      "link": "https://www.wizink.es/public/tarjetas-de-credito/tarjeta-aplazame",
       "who_can_get_it": "Age 25 or over",
       "ways_to_pay": [
         "Pay in full each month, no interest",
