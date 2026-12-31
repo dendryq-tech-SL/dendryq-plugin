@@ -1104,7 +1104,7 @@
           {
             "rate_pct": 3.0,
             "rate": "3%",
-            "where": "Dia and Dia.es",
+            "where": "Dia shops and Dia online",
             "limit": "€5 a month",
             "cap_eur": 5.0,
             "cap_period": "month",
@@ -2492,7 +2492,7 @@
           {
             "rate_pct": 10.0,
             "rate": "10%",
-            "where": "Iberia tickets at iberia.com (once a year)",
+            "where": "Iberia tickets bought online (once a year)",
             "limit": "No limit stated",
             "condition": "None"
           },
@@ -2516,7 +2516,7 @@
             "programme": "Iberia Club",
             "per_eur": 1.0,
             "rate": "1",
-            "where": "Iberia tickets at iberia.com",
+            "where": "Iberia tickets bought online",
             "limit": "No limit stated",
             "condition": "None"
           },
@@ -3490,7 +3490,7 @@
             "programme": "Iberia Club",
             "per_eur": 3.0,
             "rate": "3",
-            "where": "Iberia tickets at iberia.com",
+            "where": "Iberia tickets bought online",
             "limit": "No limit stated",
             "condition": "None"
           }
