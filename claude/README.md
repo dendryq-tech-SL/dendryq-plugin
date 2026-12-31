@@ -27,7 +27,7 @@ You see up to five cards, or the full list if you ask.
 
 ## Connection
 
-This plugin uses the dendryq connector at `https://dendryq.com/mcp`. No account needed.
+This plugin includes a copy of the published card terms, so a question can be answered from that copy. The dendryq connector at `https://dendryq.com/mcp` has the same search. No account needed. To turn the connector on, open this plugin, open Connectors, and connect dendryq.
 
 ## Good to know
 
@@ -35,19 +35,20 @@ This is information, not financial advice or an application. dendryq does not pi
 
 ## What this plugin connects to
 
-It contains one skill and two ready-made lists, one for Portugal and one for Spain. They call one tool, `search_credit_cards`, at `https://dendryq.com/mcp`, which reads dendryq's stored copy of the banks' terms. It does nothing else on your device. Card links pass through dendryq before opening the bank's page.
+It contains one skill, two ready-made lists, one for Portugal and one for Spain, and a copy of the published card terms. The skill can call one tool, `search_credit_cards`, at `https://dendryq.com/mcp`. When the connector answers, card links pass through dendryq before opening the bank's page. When the file answers, the link opens the bank's page.
 
 ## Data and privacy
 
-- **Sent:** country and any bank, card, reward, perk or insurance you ask for.
-- **Logged:** that search, the cards shown and which assistant asked. Logs are kept until you ask support to delete them.
-- **Link clicks:** counted without cookies or IP addresses.
+- **File search:** the question is answered from the copy in the plugin. That search is not sent to dendryq.
+- **Connector search, when connected:** country and any bank, card, reward, perk or insurance you ask for.
+- **Logged, connector only:** that search, the cards shown and which assistant asked. Logs are kept until you ask support to delete them.
+- **Link clicks:** counted without cookies or IP addresses, on connector links.
 - **Not collected:** name, phone number or NIF.
 
 [Privacy policy](https://dendryq.com/privacy)
 
 ## Troubleshooting
 
-- **No cards found:** check the connector is connected, then ask again.
+- **No cards found:** ask again, and say Portugal or Spain.
 - **Missing figure:** we didn't find it on the bank's page.
 - **Anything else:** support@dendryq.com

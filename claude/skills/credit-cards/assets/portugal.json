@@ -1,0 +1,2907 @@
+{
+  "country": "PT",
+  "data_checked": "2026-11-26",
+  "cards": [
+    {
+      "bank": "Millennium BCP",
+      "card": "GO!",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/go",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 15.52,
+        "if_fee_waived": 15.52
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Abanca Portugal",
+      "card": "ABANCA Silver",
+      "country": "PT",
+      "link": "https://www.abanca.pt/pt/cartoes/cartao-credito-silver/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 15.72,
+        "if_fee_waived": 15.72
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Oney",
+      "card": "Auchan+",
+      "country": "PT",
+      "link": "https://www.oney.pt/cartao/cartao-oney-auchan-mais?ammountValue=1500#2",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.11,
+        "if_fee_waived": 18.11
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 5.0,
+            "rate": "Up to 5%",
+            "where": "Toma Lá Mais 5 shops at Alegro and Auchan galleries (to the Bónus account)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Card fraud or loss",
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Oney",
+      "card": "IKEA Family",
+      "country": "PT",
+      "link": "https://www.oney.pt/cartao/cartao-credito-ikea-family",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.11,
+        "if_fee_waived": 18.11
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Purchases outside IKEA",
+            "limit": "€200 a year",
+            "cap_eur": 200.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ],
+        "points": [
+          {
+            "programme": "IKEA Family",
+            "per_eur": "Not stated",
+            "rate": "Not stated",
+            "where": "IKEA stores (reward keys)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Card fraud or loss",
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Oney",
+      "card": "LEROY MERLIN+",
+      "country": "PT",
+      "link": "https://www.oney.pt/cartao/cartao-credito-leroy-merlin-mais",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.11,
+        "if_fee_waived": 18.11
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Purchases outside Leroy Merlin, paid with interest",
+            "limit": "€200 a year",
+            "cap_eur": 200.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Oney",
+      "card": "Norauto+",
+      "country": "PT",
+      "link": "https://www.oney.pt/cartao/cartao-norauto",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.11,
+        "if_fee_waived": 18.11
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Purchases outside the Oney network, paid with interest",
+            "limit": "€200 a year",
+            "cap_eur": 200.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "SL Benfica tickets, up to 2 per game",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Benfica Megastore",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "points": [
+          {
+            "programme": "Not stated",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere (for Norauto purchases)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Bankinter Portugal",
+      "card": "BK POWER",
+      "country": "PT",
+      "link": "https://www.bankinter.pt/cartoes/cartoes-credito-bankinter/bk-power",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.46,
+        "if_fee_waived": 18.46
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "Cartão Benfica",
+      "country": "PT",
+      "link": "https://www.wizink.pt/public/cartao-benfica",
+      "who_can_get_it": "Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.54,
+        "if_fee_waived": 18.54
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 2.0,
+            "rate": "2%",
+            "where": "All purchases",
+            "limit": "€156 a year (shared)",
+            "cap_eur": 156.0,
+            "cap_period": "year",
+            "condition": "Benfica members (sócios)"
+          },
+          {
+            "rate_pct": 1.0,
+            "rate": "1%",
+            "where": "All purchases",
+            "limit": "€156 a year (shared)",
+            "cap_eur": 156.0,
+            "cap_period": "year",
+            "condition": "Benfica supporters"
+          }
+        ]
+      },
+      "welcome_offer": "€100 2026–27 shirt voucher after €300 spent in 2 months (or a €49.99 José Henrique shirt voucher after one purchase), for online applications (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Tickets"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "Cartão Moeve gow",
+      "country": "PT",
+      "link": "https://www.wizink.pt/public/cartao-moeve-gow",
+      "who_can_get_it": "Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.54,
+        "if_fee_waived": 18.54
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "€0.16 per litre",
+            "where": "Standard fuel at Moeve and Cepsa stations",
+            "limit": "60 L a purchase, 120 L a day, 2,160 L a year (shared)",
+            "condition": "Credited as gow balance"
+          },
+          {
+            "rate_pct": "Not stated",
+            "rate": "€0.17 per litre",
+            "where": "Premium fuel (Cepsa Óptima, Moeve Max) at Moeve and Cepsa stations",
+            "limit": "60 L a purchase, 120 L a day, 2,160 L a year (shared)",
+            "condition": "Credited as gow balance"
+          },
+          {
+            "rate_pct": 1.0,
+            "rate": "1%",
+            "where": "Purchases outside any petrol station",
+            "limit": "On up to €3,600 of purchases a year",
+            "cap_eur": 36.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "WiZink Extra partners (more than 30 brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€50 Moeve voucher after €150 spent in 2 months (or €20 after one purchase), for online applications (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Tickets",
+        "Vehicle"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "Interpass WiZink",
+      "country": "PT",
+      "link": "https://www.wizink.pt/public/cartoes-de-credito/cartao-interpass",
+      "who_can_get_it": "Paying members of Clube Interpass; Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.54,
+        "if_fee_waived": 18.54
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Grupo Interpass travel agency and Clube Interpass yearly fee",
+            "limit": "€120 a year",
+            "cap_eur": 120.0,
+            "cap_period": "year",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 1.0,
+            "rate": "1%",
+            "where": "other purchases (as a yearly voucher)",
+            "limit": "€120 a year",
+            "cap_eur": 120.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "WiZink benefits programme (30+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€90 Interpass voucher after €300 spent in 2 months, for new Interpass members (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Payment protection",
+        "Tickets"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "WiZink Flex",
+      "country": "PT",
+      "link": "https://www.wizink.pt/public/cartoes-de-credito/wizink-flex",
+      "who_can_get_it": "New clients only; Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.54,
+        "if_fee_waived": 18.54
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "WiZink benefits programme (30+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€70 Worten voucher (or an air fryer or a smartwatch) after one purchase in 2 months, for online applications (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "WiZink Rewards",
+      "country": "PT",
+      "link": "https://www.wizink.pt/public/cartoes-de-credito/wizink-rewards",
+      "who_can_get_it": "New clients only; Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.54,
+        "if_fee_waived": 18.54
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "WiZink benefits programme (30+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "points": [
+          {
+            "programme": "WiZink Rewards",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€120 Worten voucher (or €100 Cartão Dá, €120 IKEA gift card) after €300 spent in 2 months, for online applications (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "ActivoBank",
+      "card": "Classic",
+      "country": "PT",
+      "link": "https://www.activobank.pt/cartao-credito",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 17.91,
+        "if_fee_waived": 17.91
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "iServices",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "10% cashback, up to €30, on online purchases after registering code CLASSIC30 (until 31 Dec 2026); 3 interest-free instalments (until 30 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco CTT",
+      "card": "Cartão de Crédito",
+      "country": "PT",
+      "link": "https://www.bancoctt.pt/o-seu-dia-a-dia/cartao-de-credito-banco-ctt",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.48,
+        "if_fee_waived": 18.48
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Cetelem",
+      "card": "Black Plus",
+      "country": "PT",
+      "link": "https://www.cetelem.pt/cartao-de-credito-black",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 15.31,
+        "if_fee_waived": 15.31
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Supermarkets, restaurants, petrol stations, EV charging, ride-hailing and streaming",
+            "limit": "€10 a month and €120 a year",
+            "cap_eur": 120.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Black Plus Discount Club (hundreds of brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery",
+        "Purchase protection",
+        "Card fraud or loss",
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Millennium BCP",
+      "card": "Classic",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/classic",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 10.0,
+        "from_second_year": 10.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Conta Millennium + Cliente Frequente",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Conta Millennium + Programa Prestige",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Conta Millennium + Mais Portugal",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 15.37,
+        "if_fee_waived": 13.85
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 25.0,
+            "rate": "25%",
+            "where": "Avis car rental in Portugal",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 15.0,
+            "rate": "15%",
+            "where": "Avis elsewhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Crédito Agrícola",
+      "card": "Clube A Crédito Particular",
+      "country": "PT",
+      "link": "https://www.creditoagricola.pt/particulares/cartoes/cartao-clube-a-credito",
+      "who_can_get_it": "Paying members of Crédito Agrícola (associados)",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 12.0,
+        "from_second_year": 12.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "€250+ monthly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 14.73,
+        "if_fee_waived": 12.91
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "CA Cashback partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 1.5,
+            "rate": "1.5%",
+            "where": "CA Seguros insurance premiums (not motor, farm machinery or workplace accident)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Caixa IN",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-Caixa-IN.aspx",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 12.0,
+        "from_second_year": 12.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 14.73,
+        "if_fee_waived": 14.73
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery",
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Novobanco",
+      "card": "Verde",
+      "country": "PT",
+      "link": "https://www.novobanco.pt/particulares/cartoes/cartoes-de-credito/verde",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 13.0,
+        "from_second_year": 13.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 16.43,
+        "if_fee_waived": 16.43
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "novobanco cashback partners (300+ shops and partners)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco BPI",
+      "card": "BPI Enjoy",
+      "country": "PT",
+      "link": "https://www.bancobpi.pt/particulares/cartoes/cartoes-credito/cartao-bpi-enjoy",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 14.0,
+        "from_second_year": 14.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 16.8,
+        "if_fee_waived": 16.8
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Programa de Benefícios BPI offers",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Hertz car rental in Portugal",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Experiência Campers",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Hertz car rental abroad",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€30 cashback after 3 purchases totalling €300",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Bankinter Portugal",
+      "card": "BK Classic",
+      "country": "PT",
+      "link": "https://www.bankinter.pt/cartoes/cartoes-credito-bankinter/classic",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 15.0,
+        "from_second_year": 15.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 17.3,
+        "if_fee_waived": 17.3
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Bankinter Portugal",
+      "card": "BK Premier",
+      "country": "PT",
+      "link": "https://www.bankinter.pt/cartoes/cartoes-credito-bankinter/premier",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 15.0,
+        "from_second_year": 15.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.69,
+        "if_fee_waived": 19.69
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Caixa ISIC",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-Caixa-ISIC.aspx",
+      "who_can_get_it": "Students",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 18.0,
+        "from_second_year": 18.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 12.84,
+        "if_fee_waived": 12.84
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 15.0,
+            "rate": "15%",
+            "where": "E-books",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Caixa Classic",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-Caixa-Classic.aspx",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 18.0,
+        "from_second_year": 18.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 17.07,
+        "if_fee_waived": 17.07
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Sempre em Caixa partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Crédito Agrícola",
+      "card": "Classic",
+      "country": "PT",
+      "link": "https://www.creditoagricola.pt/particulares/cartoes/cartao-classic",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 18.0,
+        "from_second_year": 18.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "€250+ monthly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 17.07,
+        "if_fee_waived": 14.29
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "CA Cashback partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco Montepio",
+      "card": "Classic",
+      "country": "PT",
+      "link": "https://www.bancomontepio.pt/particulares/dia-a-dia/cartoes#classic",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 18.0,
+        "from_second_year": 18.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€150 monthly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 11.38,
+        "if_fee_waived": 8.77
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-26"
+    },
+    {
+      "bank": "Banco BPI",
+      "card": "BPI Classic",
+      "country": "PT",
+      "link": "https://www.bancobpi.pt/particulares/cartoes/cartoes-credito/cartao-bpi-classic",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 20.0,
+        "from_second_year": 20.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Conta Valor BPI or Plano Valor",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 16.07,
+        "if_fee_waived": 13.02
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Programa de Benefícios BPI offers",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Hertz car rental in Portugal",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Experiência Campers",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Hertz car rental abroad",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€30 cashback after 3 purchases totalling €300",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Banco BEST",
+      "card": "Best Gold Visa",
+      "country": "PT",
+      "link": "https://www.bancobest.pt/ptg/best__cartoes?active=goldvisa",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 22.0,
+        "from_second_year": 22.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Conta Digital Ordenado or Protocolo Ordenado Especial",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 11.63,
+        "if_fee_waived": 8.44
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 30.0,
+            "rate": "Up to 30%",
+            "where": "Hotels, travel, technology, lifestyle and entertainment",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Miles&More Classic",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-MilesAndMore-Classic.aspx",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 25.0,
+        "from_second_year": 25.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.38,
+        "if_fee_waived": 18.38
+      },
+      "rewards": {
+        "miles": [
+          {
+            "programme": "Miles & More",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "All purchases (not gambling)",
+            "limit": "No limit stated",
+            "condition": "Counted per full €5 spent (5 miles for each €5)"
+          }
+        ]
+      },
+      "welcome_offer": "2,000 miles on first joining; 1,000 more miles after the first use, for new Miles & More members (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Caixa ITIC",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-de-credito-Caixa-ITIC.aspx",
+      "who_can_get_it": "Teachers",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 25.0,
+        "from_second_year": 25.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.48,
+        "if_fee_waived": 18.48
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 15.0,
+            "rate": "15%",
+            "where": "All items",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "points": [
+          {
+            "programme": "Not stated",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere (not cash advances or gambling)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "500 welcome points after the first purchase",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Novobanco",
+      "card": "Gold",
+      "country": "PT",
+      "link": "https://www.novobanco.pt/particulares/cartoes/cartoes-de-credito/gold",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 25.0,
+        "from_second_year": 25.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Conta 360°, +351 or Golden Key holder",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 19.05,
+        "if_fee_waived": 15.12
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "novobanco cashback partners (300+ shops and partners)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Novobanco",
+      "card": "Gold 360°",
+      "country": "PT",
+      "link": "https://www.novobanco.pt/particulares/cartoes/cartoes-de-credito/gold-360",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 25.0,
+        "from_second_year": 25.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.05,
+        "if_fee_waived": 19.05
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "novobanco cashback partners (300+ shops and partners)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Millennium BCP",
+      "card": "Gold Prestige",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/gold-prestige",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 30.0,
+        "from_second_year": 30.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Conta Millennium + Programa Prestige",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Conta Millennium + Prestige Direto Start & Family",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 18.52,
+        "if_fee_waived": 13.85
+      },
+      "rewards": {
+        "points": [
+          {
+            "programme": "Millennium Rewards",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Legal or liability",
+        "Home assistance"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Bankinter Portugal",
+      "card": "Bankinter BK Gold",
+      "country": "PT",
+      "link": "https://www.bankinter.pt/cartoes/cartoes-credito-bankinter/gold",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 30.0,
+        "from_second_year": 30.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 20.9,
+        "if_fee_waived": 20.9
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "ActivoBank",
+      "card": "Gold",
+      "country": "PT",
+      "link": "https://www.activobank.pt/cartao-credito-ab-gold",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 34.5,
+        "from_second_year": 34.5
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.11,
+        "if_fee_waived": 18.11
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 2.0,
+            "rate": "2%",
+            "where": "Restaurants, ride-hailing, food delivery and streaming",
+            "limit": "€5 a month",
+            "cap_eur": 5.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "iServices",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€80 cashback after €1,500 spent and registering code GOLD80, if you have not held the card in the past 24 months (until 31 Dec 2026); 3 interest-free instalments (until 30 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Card fraud or loss",
+        "Medical or hospital"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Santander Portugal",
+      "card": "Santander",
+      "country": "PT",
+      "link": "https://www.santander.pt/cartoes-credito/cartao-de-credito-santander",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 36.0,
+        "from_second_year": 36.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "€300+ monthly spending",
+          "yearly_fee_eur": 27.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 16.41,
+        "if_fee_waived": 15.0
+      },
+      "rewards": {
+        "points": [
+          {
+            "programme": "Santander Rewards",
+            "per_eur": 0.5,
+            "rate": "0.5",
+            "where": "Everywhere (on up to €2,000 a month)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "No yearly fee until Dec 2027, after applying by 2 Dec 2026; 5% cashback, up to €60, after using the card by 31 Jan",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco BEST",
+      "card": "Best Gold Plus Visa",
+      "country": "PT",
+      "link": "https://www.bancobest.pt/ptg/best__cartoes?active=goldvisaplus",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 40.0,
+        "from_second_year": 40.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.53,
+        "if_fee_waived": 18.53
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 0.33,
+            "rate": "€1 per €300",
+            "where": "Credit purchases (instead of miles)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 30.0,
+            "rate": "Up to 30%",
+            "where": "Hotels, travel, technology, lifestyle and entertainment",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "TAP Miles&Go",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Credit purchases (instead of cashback)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Millennium BCP",
+      "card": "TAP Classic",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/tap-classic",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 40.0,
+        "from_second_year": 40.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.42,
+        "if_fee_waived": 19.42
+      },
+      "rewards": {
+        "miles": [
+          {
+            "programme": "TAP Miles&Go",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Trip cancellation"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Crédito Agrícola",
+      "card": "Premier",
+      "country": "PT",
+      "link": "https://www.creditoagricola.pt/particulares/cartoes/cartao-premier",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 48.0,
+        "from_second_year": 48.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "€500+ monthly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 21.65,
+        "if_fee_waived": 14.01
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "CA Cashback partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Bicester Collection stores",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Home assistance"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Caixa Gold",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-Caixa-Gold.aspx",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 50.0,
+        "from_second_year": 50.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.81,
+        "if_fee_waived": 21.81
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "TopAtlântico (car rental, hotels, flights, holidays)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "points": [
+          {
+            "programme": "Not stated",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere (not cash advances or gambling)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Purchase protection",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Trip cancellation",
+        "Baggage",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Abanca Portugal",
+      "card": "ABANCA Gold",
+      "country": "PT",
+      "link": "https://www.abanca.pt/pt/cartoes/novo-cartao-credito-gold/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 50.0,
+        "from_second_year": 50.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 17.58,
+        "if_fee_waived": 17.58
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco BPI",
+      "card": "BPI Gold+",
+      "country": "PT",
+      "link": "https://www.bancobpi.pt/particulares/cartoes/cartoes-credito/cartao-bpi-gold-mais",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 50.0,
+        "from_second_year": 50.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Plano Mais",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Conta BPI Premier",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 21.79,
+        "if_fee_waived": 13.83
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Programa de Benefícios BPI offers",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Car rental in Portugal",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€30 cashback after 3 purchases totalling €300",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Miles&More Gold",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-MilesAndMore-Gold.aspx",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 60.0,
+        "from_second_year": 60.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 24.22,
+        "if_fee_waived": 24.22
+      },
+      "rewards": {
+        "miles": [
+          {
+            "programme": "Miles & More",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "All purchases (not gambling)",
+            "limit": "No limit stated",
+            "condition": "Counted per full €5 spent (5 miles for each €5)"
+          }
+        ]
+      },
+      "welcome_offer": "4,000 miles on first joining; 1,000 more miles after the first use, for new Miles & More members (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Purchase protection",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Trip cancellation",
+        "Baggage",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Bankinter Portugal",
+      "card": "Bankinter BK Platinum",
+      "country": "PT",
+      "link": "https://www.bankinter.pt/cartoes/cartoes-credito-bankinter/platinum",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 60.0,
+        "from_second_year": 60.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 25.53,
+        "if_fee_waived": 25.53
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco Montepio",
+      "card": "Gold",
+      "country": "PT",
+      "link": "https://www.bancomontepio.pt/particulares/dia-a-dia/cartoes#gold",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 60.0,
+        "from_second_year": 60.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€250 monthly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 21.05,
+        "if_fee_waived": 11.62
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-26"
+    },
+    {
+      "bank": "Novobanco",
+      "card": "Branco",
+      "country": "PT",
+      "link": "https://www.novobanco.pt/particulares/cartoes/cartoes-de-credito/branco",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 65.0,
+        "from_second_year": 65.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 10.55,
+        "if_fee_waived": 10.55
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "novobanco cashback partners (300+ shops and partners)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Santander Portugal",
+      "card": "Gold",
+      "country": "PT",
+      "link": "https://www.santander.pt/cartoes-credito/cartao-gold",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 72.0,
+        "from_second_year": 72.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "€600+ monthly spending",
+          "yearly_fee_eur": 54.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 23.97,
+        "if_fee_waived": 20.89
+      },
+      "rewards": {
+        "points": [
+          {
+            "programme": "Santander Rewards",
+            "per_eur": 0.5,
+            "rate": "0.5",
+            "where": "Everywhere (on up to €2,000 a month)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "No yearly fee until Dec 2027, after applying by 2 Dec 2026 and using the card by 31 Jan; Up to €120 cashback on the same conditions (until 2 Dec 2026); No fees on purchases outside the eurozone and on withdrawals up to €1,000 a month (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Medical or hospital",
+        "Trip cancellation",
+        "Baggage",
+        "Home assistance",
+        "Flight delay",
+        "Vehicle"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Millennium BCP",
+      "card": "Platinum",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/platinum",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 80.0,
+        "from_second_year": 80.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 26.27,
+        "if_fee_waived": 26.27
+      },
+      "rewards": {
+        "points": [
+          {
+            "programme": "Millennium Rewards",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Trip cancellation",
+        "Legal or liability",
+        "Home assistance"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Millennium BCP",
+      "card": "TAP Gold",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/tap-gold",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 80.0,
+        "from_second_year": 80.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 27.38,
+        "if_fee_waived": 27.38
+      },
+      "rewards": {
+        "miles": [
+          {
+            "programme": "TAP Miles&Go",
+            "per_eur": 1.5,
+            "rate": "1.5",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Trip cancellation"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Abanca Portugal",
+      "card": "ABANCA Private",
+      "country": "PT",
+      "link": "https://www.abanca.pt/pt/cartoes/cartao-credito-private/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 80.0,
+        "from_second_year": 80.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.96,
+        "if_fee_waived": 21.96
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Card fraud or loss"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Caixa Geral de Depósitos",
+      "card": "Caixa Platina",
+      "country": "PT",
+      "link": "https://www.cgd.pt/Particulares/Cartoes/Cartoes-de-Credito/Pages/Cartao-Credito-Caixa-Platina.aspx",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 90.0,
+        "from_second_year": 90.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 29.39,
+        "if_fee_waived": 29.39
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Various partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Purchase protection",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Trip cancellation",
+        "Baggage",
+        "Legal or liability",
+        "Home assistance",
+        "Vehicle"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Banco BPI",
+      "card": "BPI Platina",
+      "country": "PT",
+      "link": "https://www.bancobpi.pt/particulares/cartoes/cartoes-credito/cartao-bpi-platina",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 100.0,
+        "from_second_year": 100.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 25.37,
+        "if_fee_waived": 25.37
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Programa de Benefícios BPI offers",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Air Refund service fee",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€30 cashback after 3 purchases totalling €300",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Payment protection",
+        "Trip cancellation",
+        "Baggage",
+        "Legal or liability",
+        "Home assistance"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Novobanco",
+      "card": "Platinum 360º",
+      "country": "PT",
+      "link": "https://www.novobanco.pt/particulares/cartoes/cartoes-de-credito/platinum",
+      "who_can_get_it": "Selected clients only",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 110.0,
+        "from_second_year": 110.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Conta Singular or Conta 360º holder",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 36.19,
+        "if_fee_waived": 16.76
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "novobanco cashback partners (300+ shops and partners)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Santander Portugal",
+      "card": "Platinum",
+      "country": "PT",
+      "link": "https://www.santander.pt/cartoes-credito/cartao-platinum",
+      "who_can_get_it": "Private banking clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 150.0,
+        "from_second_year": 150.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 40.84,
+        "if_fee_waived": 40.84
+      },
+      "rewards": {
+        "points": [
+          {
+            "programme": "Santander Rewards",
+            "per_eur": 0.5,
+            "rate": "0.5",
+            "where": "Everywhere (on up to €2,000 a month)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "Programa de Milhas",
+            "per_eur": 1.5,
+            "rate": "1.5",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Trip cancellation",
+        "Baggage",
+        "Flight delay"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Millennium BCP",
+      "card": "TAP Platinum",
+      "country": "PT",
+      "link": "https://www.millenniumbcp.pt/cartoes/cartao-credito/tap-platinum",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 300.0,
+        "from_second_year": 300.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 78.76,
+        "if_fee_waived": 78.76
+      },
+      "rewards": {
+        "miles": [
+          {
+            "programme": "TAP Miles&Go",
+            "per_eur": 2.0,
+            "rate": "2",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Card fraud or loss",
+        "Medical or hospital",
+        "Trip cancellation"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "BBVA Portugal",
+      "card": "Depois Classic BBVA",
+      "country": "PT",
+      "link": "https://www.bbva.pt/pessoas/produtos/cartoes/credito/depois-classic.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 19.23,
+        "from_second_year": 19.23
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€3,500 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 16.0,
+        "if_fee_waived": 13.07
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Clube BBVA +vantagens partners (200+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 50.0,
+            "rate": "Up to 50%",
+            "where": "Clube BBVA +vantagens partners (200+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA Portugal",
+      "card": "Depois Gold BBVA",
+      "country": "PT",
+      "link": "https://www.bbva.pt/pessoas/produtos/cartoes/credito/depois-gold.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 69.71,
+        "from_second_year": 69.71
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€5,000 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 23.46,
+        "if_fee_waived": 12.29
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Clube BBVA +vantagens partners (200+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 50.0,
+            "rate": "Up to 50%",
+            "where": "Clube BBVA +vantagens partners (200+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA Portugal",
+      "card": "Private BBVA",
+      "country": "PT",
+      "link": "https://www.bbva.pt/pessoas/produtos/cartoes/credito/private.html",
+      "who_can_get_it": "Private banking clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 86.54,
+        "from_second_year": 86.54
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€5,000 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 27.54,
+        "if_fee_waived": 13.24
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Clube BBVA +vantagens partners (200+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 50.0,
+            "rate": "Up to 50%",
+            "where": "Clube BBVA +vantagens partners (200+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Baggage"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Banco BPI",
+      "card": "BPI Now",
+      "country": "PT",
+      "link": "https://www.bancobpi.pt/particulares/cartoes/cartoes-credito/cartao-bpi-now",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 15.33,
+        "if_fee_waived": 15.33
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Programa de Benefícios BPI offers",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Hertz car rental in Portugal",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Experiência Campers",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Hertz car rental abroad",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Crédito Agrícola",
+      "card": "CA&Companhia",
+      "country": "PT",
+      "link": "https://www.creditoagricola.pt/particulares/cartoes/cartao-ca-e-companhia",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.5,
+        "if_fee_waived": 18.5
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "CA Cashback partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Partner shops",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Universo",
+      "card": "Universo",
+      "country": "PT",
+      "link": "https://universo.pt/cartao-de-credito-universo/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.51,
+        "if_fee_waived": 18.51
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Continente and Meu Super",
+            "limit": "€10 a month (shared)",
+            "cap_eur": 10.0,
+            "cap_period": "month",
+            "condition": "Paid in Fim do Mês mode"
+          },
+          {
+            "rate_pct": 1.0,
+            "rate": "1%",
+            "where": "Other purchases",
+            "limit": "€10 a month (shared)",
+            "cap_eur": 10.0,
+            "cap_period": "month",
+            "condition": "Paid in Fim do Mês mode"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    }
+  ]
+}

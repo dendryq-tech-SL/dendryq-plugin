@@ -1,0 +1,3673 @@
+{
+  "country": "ES",
+  "data_checked": "2026-11-26",
+  "cards": [
+    {
+      "bank": "MyInvestor",
+      "card": "Tarjeta de crédito",
+      "country": "ES",
+      "link": "https://myinvestor.es/cuentas-tarjetas/tarjetas/?tab=credito",
+      "who_can_get_it": "Account holder (>3 months old) + €1.200 average balance",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 6.01,
+        "if_fee_waived": 6.01
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 0.5,
+            "rate": "0.5%",
+            "where": "All purchases (on up to €2,000 a month)",
+            "limit": "€10 a month",
+            "cap_eur": 10.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Abanca",
+      "card": "Visa Proyecta",
+      "country": "ES",
+      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-visa-proyecta/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 11.85,
+        "if_fee_waived": 11.85
+      },
+      "rewards": "None",
+      "welcome_offer": "1% cashback on purchases in shops (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Abanca",
+      "card": "Visa Clip",
+      "country": "ES",
+      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-visa-clip/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 16.08,
+        "if_fee_waived": 16.08
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 4.0,
+            "rate": "4%",
+            "where": "Galp stations",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Card fraud or loss",
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Deutsche Bank",
+      "card": "Familia DB",
+      "country": "ES",
+      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/familia.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Subscribed to \"programa Club Descuento DB\"",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 18.16,
+        "if_fee_waived": 18.16
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "250+ Club Descuento DB offers",
+            "limit": "€100 a month",
+            "cap_eur": 100.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Deutsche Bank",
+      "card": "Shopping",
+      "country": "ES",
+      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/shopping.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Subscribed to \"programa Club Descuento DB\"",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 18.16,
+        "if_fee_waived": 18.16
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Large stores (on up to €500 a month)",
+            "limit": "€100 a month",
+            "cap_eur": 100.0,
+            "cap_period": "month",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "online through Club Descuento DB",
+            "limit": "€100 a month",
+            "cap_eur": 100.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Joven Visa +ONE",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-joven-visa-mas-one/",
+      "who_can_get_it": "Age 18–30",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Vehicle"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "AXI",
+      "card": "Tarjeta AXI",
+      "country": "ES",
+      "link": "https://axi-card.es/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.59,
+        "if_fee_waived": 21.59
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Bankinter Consumer Finance",
+      "card": "Club Mapfre",
+      "country": "ES",
+      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-clubmapfre",
+      "who_can_get_it": "Mapfre insurance customers (Club Mapfre members)",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 22.6,
+        "if_fee_waived": 22.6
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 2.0,
+            "rate": "2%",
+            "where": "Mapfre",
+            "limit": "€5 a month",
+            "cap_eur": 5.0,
+            "cap_period": "month",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 0.1,
+            "rate": "0.1%",
+            "where": "other shops (paid as Tréboles: €1 off the Mapfre policy renewal each)",
+            "limit": "€5 a month",
+            "cap_eur": 5.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ],
+        "points": [
+          {
+            "programme": "Club Mapfre (Tréboles)",
+            "per_eur": "Not stated",
+            "rate": "Not stated",
+            "where": "Club Mapfre partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Bankinter Consumer Finance",
+      "card": "Mastercard Moeve gow",
+      "country": "ES",
+      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-moeve",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 22.6,
+        "if_fee_waived": 22.6
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 0.3,
+            "rate": "0.3%",
+            "where": "Shops outside Moeve, not service stations (gow balance)",
+            "limit": "€1.65 a month",
+            "cap_eur": 1.65,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "€0.10 per litre",
+            "where": "Cepsa and Moeve fuel",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": "Not stated",
+            "rate": "€0.07 per kWh",
+            "where": "EV charging",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 8.0,
+            "rate": "€0.08 per €1",
+            "where": "shop and car wash",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Purchase protection",
+        "Payment protection"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA",
+      "card": "A Tu Ritmo Revolving",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/a-tu-ritmo.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.56,
+        "if_fee_waived": 19.56
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Aqua Más",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-credito-aqua.html",
+      "who_can_get_it": "New clients only",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.7,
+        "if_fee_waived": 21.7
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Aqua Más para jóvenes",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-credito-joven-aqua.html",
+      "who_can_get_it": "Age 18–29",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.7,
+        "if_fee_waived": 21.7
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Aqua Máxima",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-maxima.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 21.7,
+        "if_fee_waived": 21.7
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Subscriptions: Netflix, Spotify, Disney+, PlayStation Plus, DAZN, Glovo Prime, Amazon Prime, HBO Max",
+            "limit": "€100 a year",
+            "cap_eur": 100.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Aqua Oro Alto Valor Banca Personal",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/aqua-oro-alto-valor-banca-personal.html",
+      "who_can_get_it": "Premium clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.7,
+        "if_fee_waived": 21.7
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Infinite UHN",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-infinite-patrimonios.html",
+      "who_can_get_it": "Ultra-high-net-worth clients (UHN Patrimonios)",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 7.23,
+        "if_fee_waived": 7.23
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Fuel",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Leading brands",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Trip cancellation"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Platinum Alto Valor Banca Privada",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/platinum-alto-valor-banca-privada.html",
+      "who_can_get_it": "Private banking clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 16.08,
+        "if_fee_waived": 16.08
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Banco Sabadell",
+      "card": "Tarjeta de crédito Classic",
+      "country": "ES",
+      "link": "https://www.bancsabadell.com/bsnacional/es/particulares/tarjetas-bancarias/tarjeta-credito-classic/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.56,
+        "if_fee_waived": 19.56
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Banco Santander",
+      "card": "Tarjeta de Crédito Santander",
+      "country": "ES",
+      "link": "https://www.bancosantander.es/particulares/tarjetas/credito/tarjeta-credito/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.56,
+        "if_fee_waived": 19.56
+      },
+      "rewards": "None",
+      "welcome_offer": "1% cashback for a year, up to €10 a month, for first-time applicants in the app or web (until 31 Jan 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Cajamar",
+      "card": "Cajamar Consumo",
+      "country": "ES",
+      "link": "https://www.cajamar.es/es/particulares/productos-y-servicios/tarjetas/tarjeta-cajamar-consumo/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.39,
+        "if_fee_waived": 18.39
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Cetelem",
+      "card": "Tarjeta de Crédito Cetelem",
+      "country": "ES",
+      "link": "https://www.cetelem.es/tarjetas",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 23.99,
+        "if_fee_waived": 23.99
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Cofidis",
+      "card": "Tarjeta de Crédito Cofidis",
+      "country": "ES",
+      "link": "https://www.cofidis.es/es/credito-online/tarjeta-de-credito.html",
+      "who_can_get_it": "Cofidis credit line holder + over 6 months as a client and instalments paid on time",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 23.85,
+        "if_fee_waived": 23.85
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Purchase protection"
+      ],
+      "checked": "2026-11-25"
+    },
+    {
+      "bank": "Deutsche Bank",
+      "card": "Crédito Más",
+      "country": "ES",
+      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/credito-mas.html",
+      "who_can_get_it": "New clients only; Cuenta Más DB holder + salary paid in",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Cuenta Más DB holder with salary ≥€2,000 a month or ≥€50k in balances",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 18.16,
+        "if_fee_waived": 18.16
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Payment protection"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Financiera El Corte Inglés",
+      "card": "Tarjeta El Corte Inglés",
+      "country": "ES",
+      "link": "https://www.financieraelcorteingles.es/ns/tarjeta",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.56,
+        "if_fee_waived": 19.56
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 4.0,
+            "rate": "4%",
+            "where": "Repsol stations (as an El Corte Inglés voucher)",
+            "limit": "€60 a quarter",
+            "cap_eur": 60.0,
+            "cap_period": "quarter",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Free parking",
+            "where": "El Corte Inglés centres, with purchases over €35",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "ING España",
+      "card": "One ING credit card",
+      "country": "ES",
+      "link": "https://www.ing.es/tarjetas-ing/pago-flexible",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 18.95,
+        "if_fee_waived": 18.95
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Kutxabank",
+      "card": "Visa Dual Korner",
+      "country": "ES",
+      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-dual-korner/pys",
+      "who_can_get_it": "Age 18–30",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.99,
+        "if_fee_waived": 19.99
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Kutxabankplus partners (brands, concerts, events, food)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Openbank",
+      "card": "Open Credit",
+      "country": "ES",
+      "link": "https://www.openbank.es/tarjeta-credito-visa-open-credit",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 14.93,
+        "if_fee_waived": 14.93
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Travel (Visa discounts)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Medical or hospital",
+        "Baggage"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Openbank",
+      "card": "Virtual Credit",
+      "country": "ES",
+      "link": "https://www.openbank.es/tarjeta-credito-virtual",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 19.56,
+        "if_fee_waived": 19.56
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "Descuentos Open partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Revolut",
+      "card": "Tarjeta Crédito",
+      "country": "ES",
+      "link": "https://www.revolut.com/es-ES/credit-cards/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 21.94,
+        "if_fee_waived": 21.94
+      },
+      "rewards": {
+        "points": [
+          {
+            "programme": "RevPoints",
+            "per_eur": 1.5,
+            "rate": "Up to 1.5",
+            "where": "Everywhere (Ultra plan)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Depending on account plan",
+        "fast_track": "Depending on account plan"
+      },
+      "insurance": "Depending on account plan",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "WiZink",
+      "card": "MaX Dia",
+      "country": "ES",
+      "link": "https://www.wizink.es/public/tarjetas-de-credito/tarjeta-max-dia",
+      "who_can_get_it": "Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 23.85,
+        "if_fee_waived": 23.85
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Dia and Dia.es",
+            "limit": "€5 a month",
+            "cap_eur": 5.0,
+            "cap_period": "month",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 1.0,
+            "rate": "1%",
+            "where": "other shops",
+            "limit": "€3 a month",
+            "cap_eur": 3.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Medical or hospital"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "WiZink Click",
+      "country": "ES",
+      "link": "https://www.wizink.es/public/tarjetas-de-credito/wizink-click",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 23.85,
+        "if_fee_waived": 23.85
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Medical or hospital",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "WiZink",
+      "card": "WiZink Now",
+      "country": "ES",
+      "link": "https://www.wizink.es/public/tarjetas-de-credito/wizink-now",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 23.85,
+        "if_fee_waived": 23.85
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Purchase protection",
+        "Medical or hospital",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "imagin",
+      "card": "Tarjeta MyCard",
+      "country": "ES",
+      "link": "https://www.imagin.com/tarjetas/credito/tarjeta-mycard",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "imagin",
+      "card": "Tarjeta imagin crédito",
+      "country": "ES",
+      "link": "https://www.imagin.com/tarjetas/credito/tarjeta-imagin-credito",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 22.42,
+        "if_fee_waived": 22.42
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "imagin",
+      "card": "Tarjeta imagin&Go",
+      "country": "ES",
+      "link": "https://www.imagin.com/tarjetas/credito/tarjeta-imaginandgo",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 22.42,
+        "if_fee_waived": 22.42
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA",
+      "card": "VIA-T",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-telepeaje-via-t.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 15.0,
+        "from_second_year": 15.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Tolls",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Openbank",
+      "card": "VIA-T",
+      "country": "ES",
+      "link": "https://www.openbank.es/tarjeta-via-t-credito",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 15.0,
+        "from_second_year": 15.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 14.87,
+        "if_fee_waived": 14.87
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "VIA-T tolls",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Unicaja Banco",
+      "card": "Mastercard Crédito Joven Contactless",
+      "country": "ES",
+      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-mastercard-credito-joven-contactless",
+      "who_can_get_it": "Under 30",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 22.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 24.29,
+        "if_fee_waived": 24.29
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Bankinter Consumer Finance",
+      "card": "Línea Directa Aseguradora",
+      "country": "ES",
+      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-lda",
+      "who_can_get_it": "Línea Directa insurance customers",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 24.0,
+        "from_second_year": 24.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 26.55,
+        "if_fee_waived": 26.55
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Línea Directa policies",
+            "limit": "€10 a month",
+            "cap_eur": 10.0,
+            "cap_period": "month",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 0.1,
+            "rate": "0.1%",
+            "where": "other shops",
+            "limit": "€10 a month",
+            "cap_eur": 10.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "€5 a month for the first 6 months, after €150 spent each month",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Purchase protection",
+        "Payment protection"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Dorada Ibercaja",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-dorada-ibercaja/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 28.0,
+        "from_second_year": 28.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "4% off selected azulmarino holidays and cruises (until 31 Dec 2026); 3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Universal +7",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/universal-mas-7/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 28.0,
+        "from_second_year": 28.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Vehicle"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Viajes+",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-viajes.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 15.0,
+        "from_second_year": 30.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 23.87,
+        "if_fee_waived": 23.87
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 5.0,
+            "rate": "Up to 5%",
+            "where": "New bookings at B The Travel Brand",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Dorada Renfe",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-dorada-renfe/",
+      "who_can_get_it": "Over 60",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 34.0,
+        "from_second_year": 34.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 25.0,
+            "rate": "25%",
+            "where": "AVE, AVE Internacional and long-distance trains",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Vehicle"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "CaixaBank",
+      "card": "Visa &Go",
+      "country": "ES",
+      "link": "https://www.caixabank.es/particular/tarjetas/tarjeta-visa-go.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 36.0,
+        "from_second_year": 36.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Used at least once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 22.42,
+        "if_fee_waived": 22.42
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Deutsche Bank",
+      "card": "Tarjeta Crédito DB",
+      "country": "ES",
+      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/credito-db.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 40.0,
+        "from_second_year": 40.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 24.55,
+        "if_fee_waived": 24.55
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Dual",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-de-credito-visa-dual/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 42.0,
+        "from_second_year": 42.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split purchases >€1,000 a half-year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Universal",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/tarjeta-universal/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 42.0,
+        "from_second_year": 42.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€3,000 half-year spending",
+          "yearly_fee_eur": 21.0
+        },
+        {
+          "condition": ">€5,000 half-year spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Abanca",
+      "card": "Visa Tú",
+      "country": "ES",
+      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-tu/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 43.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€3,000 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 20.19,
+        "if_fee_waived": 13.63
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 4.0,
+            "rate": "4%",
+            "where": "Galp stations",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Dorada Renfe",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-dorada-renfe.html",
+      "who_can_get_it": "Over 60",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 43.0,
+        "from_second_year": 43.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 23.87,
+        "if_fee_waived": 23.87
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 40.0,
+            "rate": "Up to 40%",
+            "where": "Renfe train tickets",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Unicaja Banco",
+      "card": "Mastercard FIT Unicaja",
+      "country": "ES",
+      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-mastercard-fit",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 44.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€300 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Unicaja Banco",
+      "card": "Tarjeta Mastercard Crédito Contactless",
+      "country": "ES",
+      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-mastercard-credito-contactless",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 44.0,
+        "from_second_year": 44.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "60 purchases a year",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Plan 0,0 holder",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 28.01,
+        "if_fee_waived": 20.75
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Unicaja Banco",
+      "card": "Tarjeta de Crédito Real Madrid",
+      "country": "ES",
+      "link": "https://realmadrid.unicajabanco.es/tarjeta-credito",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 44.0,
+        "from_second_year": 44.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Madridista member + >€3,600 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 28.01,
+        "if_fee_waived": 20.75
+      },
+      "rewards": "None",
+      "welcome_offer": "1 year of Carnet Madridista Premium free",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Cajamar",
+      "card": "Crédeti",
+      "country": "ES",
+      "link": "https://www.cajamar.es/es/particulares/productos-y-servicios/tarjetas/tarjetas-credito/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 45.0,
+        "from_second_year": 45.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Salary paid in >€900",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Pension paid in >€600",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Cuenta 360 holder",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": ">€3,000 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Kutxabank",
+      "card": "Visa Classic",
+      "country": "ES",
+      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-classic/pys",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 45.0,
+        "from_second_year": 45.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 27.37,
+        "if_fee_waived": 27.37
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Kutxabank",
+      "card": "Visa Dual",
+      "country": "ES",
+      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-dual/pys",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 45.0,
+        "from_second_year": 45.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 27.37,
+        "if_fee_waived": 27.37
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Medical or hospital",
+        "Payment protection",
+        "Baggage",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Kutxabank",
+      "card": "Visa Nakar",
+      "country": "ES",
+      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-nakar/pys",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 45.0,
+        "from_second_year": 45.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 27.37,
+        "if_fee_waived": 27.37
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Bankinter Consumer Finance",
+      "card": "Air Europa VISA SUMA",
+      "country": "ES",
+      "link": "https://www.bankinterconsumerfinance.com/financiacion/tarjetas/tarjeta-credito-air-europa",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 48.0,
+        "from_second_year": 48.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 30.72,
+        "if_fee_waived": 30.72
+      },
+      "rewards": {
+        "miles": [
+          {
+            "programme": "SUMA (Air Europa)",
+            "per_eur": 3.0,
+            "rate": "3",
+            "where": "Air Europa",
+            "limit": "max 1,390 miles a month (shared)",
+            "condition": "None"
+          },
+          {
+            "programme": "SUMA (Air Europa)",
+            "per_eur": 0.5,
+            "rate": "0.5",
+            "where": "Other purchases",
+            "limit": "max 1,390 miles a month (shared)",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "Up to 12,000 welcome miles",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Purchase protection",
+        "Payment protection"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "CaixaBank",
+      "card": "MyCard",
+      "country": "ES",
+      "link": "https://www.caixabank.es/particular/tarjetas/mycard.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 48.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€3,000 yearly spending",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "<26 years",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Split or revolving used",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Subscribed to \"programa Día a Día\"",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 22.42,
+        "if_fee_waived": 22.42
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Shell-Disa",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 2.0,
+            "rate": "2%",
+            "where": "Galp stations",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "3 interest-free instalments on purchases from €40 in the first 2 months (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "CaixaBank",
+      "card": "Visa Classic",
+      "country": "ES",
+      "link": "https://www.caixabank.es/particular/tarjetas/tarjeta-visa-classic.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 48.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "<26 years",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Subscribed to \"programa Día a Día\"",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 22.42,
+        "if_fee_waived": 22.42
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Shell-Disa",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 2.0,
+            "rate": "2%",
+            "where": "Galp stations",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "3 interest-free instalments on purchases from €40 in the first 2 months (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Bankinter",
+      "card": "Tarjeta de crédito Bankinter",
+      "country": "ES",
+      "link": "https://www.bankinter.com/banca/cuentas-tarjetas/tarjetas/tarjeta-credito",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 50.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Cuenta Nómina, Profesional, Pensión, Nómina Joven, No Nómina or Tú y Yo holder",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": ">€9,000 yearly spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 19.0,
+        "if_fee_waived": 19.0
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Entertainment subscriptions (Netflix, Spotify, Disney+, Filmin); from the 2nd year only with >€9,000 yearly spending",
+            "limit": "€100 a year",
+            "cap_eur": 100.0,
+            "cap_period": "year",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Iberia Classic",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-iberia-classic.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 50.0,
+        "from_second_year": 50.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 23.87,
+        "if_fee_waived": 23.87
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Up to €0.08 per litre",
+            "where": "Repsol, Campsa and Petronor stations (Waylet balance)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Iberia, Iberia Express and Iberia Regional Air Nostrum flights (once a year)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "4,500 Avios after €2,000 spent in the first 4 months",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Iberia Cards",
+      "card": "Iberia Aire",
+      "country": "ES",
+      "link": "https://www.iberiacards.es/tarjetas-personales/iberia-aire/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 60.0,
+        "from_second_year": 60.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 34.17,
+        "if_fee_waived": 34.17
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Up to €0.08 per litre",
+            "where": "Repsol (Waylet)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Iberia tickets at iberia.com (once a year)",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Avis",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Holafly, plus a free 1GB eSIM",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "Iberia Club",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Iberia tickets at iberia.com",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "programme": "Iberia Club",
+            "per_eur": 0.5,
+            "rate": "0.5",
+            "where": "Iberia Club partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "programme": "Iberia Club",
+            "per_eur": 0.33,
+            "rate": "0.33",
+            "where": "everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "Up to 15,500 welcome Avios",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Medical or hospital"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Kutxabank",
+      "card": "Visa Oro",
+      "country": "ES",
+      "link": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/tarjetas-3/visa-oro--0/pys",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 61.0,
+        "from_second_year": 61.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 30.17,
+        "if_fee_waived": 30.17
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Premium",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/visa-premium/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 70.0,
+        "from_second_year": 70.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": ">€5,000 half-year spending",
+          "yearly_fee_eur": 35.0
+        },
+        {
+          "condition": ">€7,500 half-year spending",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Platinum Alto Valor Banca Personal",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/platinum-alto-valor-banca-personal.html",
+      "who_can_get_it": "Premium clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 70.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 27.38,
+        "if_fee_waived": 27.38
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Unicaja Banco",
+      "card": "Visa Oro",
+      "country": "ES",
+      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-visa-oro",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 70.0,
+        "from_second_year": 70.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 32.66,
+        "if_fee_waived": 32.66
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Payment protection"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Abanca",
+      "card": "Visa Oro",
+      "country": "ES",
+      "link": "https://www.abanca.com/es/tarjetas/tarjeta-credito-visa-oro/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 75.0,
+        "from_second_year": 75.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "<29 years",
+          "yearly_fee_eur": 0.0
+        },
+        {
+          "condition": "Multiple criteria combined (payroll, >€500 savings, and others)",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 28.26,
+        "if_fee_waived": 16.08
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 5.0,
+            "rate": "5%",
+            "where": "Galp stations (on up to €600 a month)",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": "Not stated",
+            "rate": "Varies by shop",
+            "where": "EURO 6000 Plus partners (120+ brands)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Medical or hospital",
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Premium Plus",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/visa-premium-plus/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 80.0,
+        "from_second_year": 80.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": "None",
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027); Up to 25% off Hertz car rental (until 30 Sep 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Deutsche Bank",
+      "card": "Tarjeta Crédito Oro DB",
+      "country": "ES",
+      "link": "https://www.deutsche-bank.es/es/particulares/cuentas-tarjetas/tarjetas/credito-oro.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 80.0,
+        "from_second_year": 80.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 31.54,
+        "if_fee_waived": 31.54
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "ATM robbery",
+        "Medical or hospital",
+        "Baggage",
+        "Legal or liability"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Aqua Oro",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/aqua-oro.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 80.0,
+        "from_second_year": 80.0
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 21.7,
+        "if_fee_waived": 21.7
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Infinite Alto Valor Banca Personal",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/infinite-alto-valor-banca-personal.html",
+      "who_can_get_it": "Premium clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 90.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 20.63,
+        "if_fee_waived": 20.63
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Leading brands",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Trip cancellation"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Infinite Alto Valor Banca Privada",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/infinite-alto-valor-banca-privada.html",
+      "who_can_get_it": "Private banking clients",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 90.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 20.63,
+        "if_fee_waived": 20.63
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 1.0,
+            "rate": "1%",
+            "where": "Fuel",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Leading brands",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery",
+        "Trip cancellation"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Visa Platinum",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-visa-platinum.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 90.0,
+        "from_second_year": 90.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 30.96,
+        "if_fee_waived": 30.96
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Banco Sabadell",
+      "card": "Tarjeta de crédito Oro",
+      "country": "ES",
+      "link": "https://www.bancsabadell.com/bsnacional/es/particulares/tarjetas-bancarias/tarjeta-credito-classic/#oro",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 90.0,
+        "from_second_year": 90.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 35.04,
+        "if_fee_waived": 35.04
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "CaixaBank",
+      "card": "Visa Oro",
+      "country": "ES",
+      "link": "https://www.caixabank.es/particular/tarjetas/tarjeta-visa-oro.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 95.0,
+        "from_second_year": 95.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not published",
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Shell-Disa",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 2.0,
+            "rate": "2%",
+            "where": "Galp stations",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Accident",
+        "Payment protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "Ibercaja",
+      "card": "Visa Premium Class",
+      "country": "ES",
+      "link": "https://www.ibercaja.es/particulares/cuentas-tarjetas/tarjetas/visa-premium-class/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 110.0,
+        "from_second_year": 110.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": "Not offered",
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 20.0,
+            "rate": "Up to 20%",
+            "where": "Avis",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 30.0,
+            "rate": "up to 30%",
+            "where": "Hertz car rental",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "3 months of eDreams Prime Plus free and up to €70 off travel, or €30 off a first flight with Prime (until 31 Oct 2027)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-19"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Iberia Icon",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-iberia-icon.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 118.8,
+        "from_second_year": 118.8
+      },
+      "ways_to_pay_less": [
+        {
+          "condition": "Split or revolving once a year",
+          "yearly_fee_eur": 0.0
+        }
+      ],
+      "cost_to_borrow_pct": {
+        "standard": 23.87,
+        "if_fee_waived": 23.87
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Up to €0.08 per litre",
+            "where": "Repsol, Campsa and Petronor stations (Waylet balance)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Iberia, Iberia Express and Iberia Regional Air Nostrum flights (once a year)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "Iberia Club",
+            "per_eur": 0.33,
+            "rate": "0.33",
+            "where": "Everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "9,000 Avios after €2,000 spent in the first 4 months",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Iberia Cards",
+      "card": "Iberia Icon",
+      "country": "ES",
+      "link": "https://www.iberiacards.es/tarjetas-personales/iberia-icon/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 118.8,
+        "from_second_year": 118.8
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 42.9,
+        "if_fee_waived": 42.9
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Iberia tickets",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "Iberia Club",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Iberia and IAG airlines",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "Up to 20,000 welcome Avios for new clients (until 31 Dec 2026)",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Medical or hospital",
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "BBVA",
+      "card": "Visa Infinite",
+      "country": "ES",
+      "link": "https://www.bbva.es/personas/productos/tarjetas/tarjeta-infinite.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 120.0,
+        "from_second_year": 120.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 30.0,
+        "if_fee_waived": 30.0
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Hotels",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "ATM robbery"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Banco Sabadell",
+      "card": "Tarjeta de crédito Platinum",
+      "country": "ES",
+      "link": "https://www.bancsabadell.com/bsnacional/es/particulares/tarjetas-bancarias/tarjeta-credito-classic/#platinum",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 120.0,
+        "from_second_year": 120.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 40.95,
+        "if_fee_waived": 40.95
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Unicaja Banco",
+      "card": "Visa Platinum",
+      "country": "ES",
+      "link": "https://www.unicajabanco.es/es/particulares/cuentas-y-tarjetas/tarjetas-de-credito/tarjeta-visa-platinum",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 120.0,
+        "from_second_year": 120.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 42.42,
+        "if_fee_waived": 42.42
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Payment protection"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Iberia Cards",
+      "card": "Iberia Icon Plus",
+      "country": "ES",
+      "link": "https://www.iberiacards.es/tarjetas-personales/icon-plus/",
+      "who_can_get_it": "Holders of Iberia Icon",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 298.8,
+        "from_second_year": 298.8
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 71.11,
+        "if_fee_waived": 71.11
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Iberia flights",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "Iberia Club",
+            "per_eur": 1.0,
+            "rate": "1",
+            "where": "Iberia, IAG, travel and Iberia Club partners",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "programme": "Iberia Club",
+            "per_eur": 0.5,
+            "rate": "0.5",
+            "where": "everywhere",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection",
+        "Medical or hospital",
+        "Trip cancellation",
+        "Baggage"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Deutsche Bank",
+      "card": "Tarjeta Crédito World Elite DB",
+      "country": "ES",
+      "link": "https://www.deutsche-bank.es/es/banca-privada/cuentas-tarjetas/world-elite.html",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 500.0,
+        "from_second_year": 500.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 166.31,
+        "if_fee_waived": 166.31
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Online purchases (250+ offers)",
+            "limit": "€100 a month",
+            "cap_eur": 100.0,
+            "cap_period": "month",
+            "condition": "None"
+          }
+        ],
+        "discounts": [
+          {
+            "rate_pct": "Not stated",
+            "rate": "Not stated",
+            "where": "Hotels, restaurants and events (Mastercard Travel and Lifestyle Services)",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "Purchase protection",
+        "Medical or hospital",
+        "Baggage"
+      ],
+      "checked": "2026-11-24"
+    },
+    {
+      "bank": "Iberia Cards",
+      "card": "Iberia Zenit",
+      "country": "ES",
+      "link": "https://www.iberiacards.es/tarjetas-personales/iberia-zenit/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 948.0,
+        "from_second_year": 948.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 993.68,
+        "if_fee_waived": 993.68
+      },
+      "rewards": {
+        "discounts": [
+          {
+            "rate_pct": 10.0,
+            "rate": "10%",
+            "where": "Iberia flights",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ],
+        "miles": [
+          {
+            "programme": "Iberia Club",
+            "per_eur": 3.0,
+            "rate": "3",
+            "where": "Iberia tickets at iberia.com",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "Up to 40,000 Avios for new clients after spending requirements (until 31 Dec 2026); Up to 10,000 Avios for existing clients after spending requirements",
+      "perks": {
+        "airport_lounge": "Yes",
+        "fast_track": "Yes"
+      },
+      "insurance": [
+        "ATM robbery",
+        "Purchase protection",
+        "Flight delay",
+        "Tickets"
+      ],
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "Plazo",
+      "card": "Tarjeta de crédito Plazo",
+      "country": "ES",
+      "link": "https://plazo.es/tarjeta-de-credito/",
+      "who_can_get_it": "Everyone",
+      "ways_to_pay": [
+        "Revolving: pay part each month, interest on the rest"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 24.19,
+        "if_fee_waived": 24.19
+      },
+      "rewards": {
+        "cashback": [
+          {
+            "rate_pct": 3.0,
+            "rate": "3%",
+            "where": "Supermarkets",
+            "limit": "No limit stated",
+            "condition": "None"
+          },
+          {
+            "rate_pct": 10.0,
+            "rate": "up to 10%",
+            "where": "170+ brands",
+            "limit": "No limit stated",
+            "condition": "None"
+          }
+        ]
+      },
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": "None",
+      "checked": "2026-11-20"
+    },
+    {
+      "bank": "WiZink",
+      "card": "Aplazame de WiZink",
+      "country": "ES",
+      "link": "https://www.wizink.es/public/tarjetas-de-credito/tarjeta-aplazame",
+      "who_can_get_it": "Age 25 or over",
+      "ways_to_pay": [
+        "Pay in full each month, no interest",
+        "Revolving: pay part each month, interest on the rest",
+        "Split a purchase into fixed instalments"
+      ],
+      "yearly_fee_eur": {
+        "first_year": 0.0,
+        "from_second_year": 0.0
+      },
+      "ways_to_pay_less": "None",
+      "cost_to_borrow_pct": {
+        "standard": 23.85,
+        "if_fee_waived": 23.85
+      },
+      "rewards": "None",
+      "welcome_offer": "None",
+      "perks": {
+        "airport_lounge": "No",
+        "fast_track": "No"
+      },
+      "insurance": [
+        "Travel assistance",
+        "Accident",
+        "Purchase protection"
+      ],
+      "checked": "2026-11-19"
+    }
+  ]
+}
